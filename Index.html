@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>My Interactive Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fc;
+      color: #222;
+      text-align: center;
+    }
+
+    nav {
+      background: #3459db;
+      padding: 20px;
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 70px 20px;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: #3459db;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    button:hover {
+      background: #203da5;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      width: 200px;
+      box-shadow: 0 4px 10px #0002;
+    }
+
+    .dark {
+      background: #172033;
+      color: white;
+    }
+
+    .dark .card {
+      background: #29364d;
+    }
+
+    footer {
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>🚀 MyWebsite</h2>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <button onclick="toggleTheme()">🌙 Dark Mode</button>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>Welcome to My Website!</h1>
+
+    <p>This is my first interactive website.</p>
+
+    <button onclick="sayHello()">Click Me 👋</button>
+
+    <p id="message" aria-live="polite"></p>
+  </section>
+
+  <section class="cards" id="about">
+
+    <div class="card">
+      <h3>🎨 HTML</h3>
+      <p>Creates website structure.</p>
+    </div>
+
+    <div class="card">
+      <h3>✨ CSS</h3>
+      <p>Styles the website.</p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ JavaScript</h3>
+      <p>Makes websites interactive.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 MyWebsite</p>
+  </footer>
+
+  <script>
+    function sayHello() {
+      document.getElementById("message").innerText =
+        "🎉 Hello! Welcome to my website!";
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+
+</body>
+</html>
